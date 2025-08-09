@@ -1,0 +1,21 @@
+html{
+    scroll-behavior: smooth;
+    font-size: 30px;
+}
+h1,
+h2{
+    color: #ea6d43;
+}
+
+p{
+    font-size: 0.8rem;
+    color: rgb(7, 99, 90);
+}
+
+.article{
+    font-size: 30px;
+}
+
+img{
+    opacity: 0.8;
+}
