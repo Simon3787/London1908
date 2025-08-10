@@ -5,11 +5,14 @@ html{
 h1,
 h2{
     color: #ea6d43;
+    text-align: center;
 }
 
 p{
     font-size: 0.8rem;
     color: rgb(7, 99, 90);
+    text-indent: 50px;
+    text-align: justify;
 }
 
 .article{
